@@ -1,0 +1,359 @@
+/* A continuous royal storybook: luminous dusk to an ivory invitation on textured paper. */
+:root{--paper:#f8f2e8;--paper-light:#fffaf1;--paper-dark:#f0e5d5;--fine-gold:#c4a772;--petal:#b66e77}
+body{background:radial-gradient(ellipse at top,#254752,#0e2934 67%);background-attachment:fixed}
+main{background:var(--paper)}
+/* Opening: a slow, cinematic change in the palace's illumination, tiny glints, and gold sky blooms. */
+.hero{min-height:625px;background:#112d43}
+.hero-photo{animation:none;inset:-4% 0 -1%;background-position:center 50%;filter:brightness(1) saturate(1);transform:scale(1.025);translate:0 var(--parallax,0px)}
+.hero.is-playing .hero-photo{animation:palaceCinematic 5.3s cubic-bezier(.23,.69,.29,1) both}
+@keyframes palaceCinematic{
+  0%{filter:brightness(.58) saturate(.68) sepia(.12);transform:scale(1.075)}
+  27%{filter:brightness(.7) saturate(.76) sepia(.08)}
+  65%{filter:brightness(.92) saturate(.98)}
+  100%{filter:brightness(1) saturate(1);transform:scale(1.025)}
+}
+.hero-aura{background:linear-gradient(180deg,#031a35a0 0%,#10273716 40%,transparent 66%,#5f3d2210 85%);z-index:-1;pointer-events:none}
+.hero-lights{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 13% 49%,#ffd47757,transparent 11%),radial-gradient(ellipse at 87% 49%,#ffd47757,transparent 11%),radial-gradient(ellipse at 50% 58%,#ffbd6350,transparent 19%),radial-gradient(ellipse at 48% 82%,#ffbf6438,transparent 16%);mix-blend-mode:screen;opacity:.7}
+.hero.is-playing .hero-lights{animation:lightsOn 5.2s ease-in-out both}
+@keyframes lightsOn{0%,20%{opacity:0}53%{opacity:.24}75%{opacity:.92}100%{opacity:.68}}
+.hero-dissolve{position:absolute;inset:auto 0 0;height:24%;z-index:2;background:linear-gradient(0deg,var(--paper) 0%,#f8f2e8e8 17%,#f8f2e88c 42%,#f8f2e81b 72%,transparent);pointer-events:none}
+.hero-copy{z-index:3;animation:none;top:clamp(4rem,7.8svh,5.7rem)}
+.hero-copy>*{opacity:1}
+.hero.is-playing .hero-copy>*{animation:royalTitle 1.6s cubic-bezier(.19,.81,.25,1) both;animation-delay:var(--intro-delay,1.6s)}
+.hero-copy .sacred{--intro-delay:.65s;margin-bottom:.65rem;font-size:.94rem}
+.hero-intro{--intro-delay:1.12s}
+.hero-copy h1{--intro-delay:1.65s;display:grid;gap:0;justify-items:center;line-height:.82;font-size:clamp(3.3rem,8.7svh,5.8rem);margin:.9rem auto .65rem;color:#ffe5a8;text-shadow:0 2px 16px #0a172b80;font-weight:400}
+.hero-copy h1 i{font-size:.40em;line-height:.76;margin:.19em 0 .28em;color:#f2d29a}
+.hero-invite{--intro-delay:2.1s;margin:.8rem 0 .1rem;font-size:1.25rem}
+.hero-copy .ornament{--intro-delay:2.4s;margin:.9rem auto .25rem}
+.hero-venue{--intro-delay:2.65s;font-size:.86rem;letter-spacing:.32em;color:#fff0c5}
+@keyframes royalTitle{from{opacity:0;transform:translateY(12px);filter:blur(3px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+.hero-next{z-index:5;color:#77562f;text-shadow:none;bottom:calc(env(safe-area-inset-bottom) + 15px);font-size:1.24rem;animation:none}
+.hero.is-playing .hero-next{animation:royalTitle 1.4s 3.2s both}
+.hero-next span:last-child{color:#956f3c}
+.sky-show{position:absolute;inset:0;pointer-events:none;z-index:1}
+.sky-burst{position:absolute;width:1px;height:1px;left:var(--left);top:var(--top);opacity:0}
+.hero.is-playing .sky-burst{opacity:1}
+.sky-burst i{display:block;position:absolute;width:var(--dot,3px);height:var(--dot,3px);border-radius:50%;background:#fff0b0;box-shadow:0 0 7px 1px #ffca66;opacity:0}
+.hero.is-playing .sky-burst i{animation:goldBloom 2.7s var(--burst-delay) cubic-bezier(.1,.58,.27,1) both}
+@keyframes goldBloom{
+ 0%{opacity:0;transform:translate(0,0) scale(.25)}
+ 10%{opacity:1}
+ 52%{opacity:.9;transform:translate(var(--x),var(--y)) scale(.85)}
+ 100%{opacity:0;transform:translate(calc(var(--x)*1.35),calc(var(--y)*1.35 + 18px)) scale(.16)}
+}
+.spark{animation-duration:var(--duration)!important}
+.spark:nth-child(4n){width:8px;height:8px;border-radius:0;clip-path:polygon(50% 0,59% 39%,100% 50%,59% 60%,50% 100%,41% 60%,0 50%,41% 40%);box-shadow:none;background:#fff3cc}
+.toolbar{gap:.42rem}
+.control{width:41px;height:41px;background:#173348e8;backdrop-filter:blur(9px);border-color:#ddc698b0;transition:background .25s,transform .2s;color:#ffe9ba;box-shadow:0 4px 16px #061d2c22}
+.control:active{transform:scale(.93)}.replay{font:1.4rem/1 Georgia,serif}
+body.on-paper .control{background:#fff8ebef;color:#8b6734;border-color:#c9ad7e;box-shadow:0 3px 14px #6a452225}
+body.on-paper .sound[aria-pressed=true]{background:#b3925c;color:white}
+
+/* Consistent paper, decorative botanical motifs, quiet gold frames and reveal motions. */
+.section{background:radial-gradient(ellipse at 50% 18%,#fffaf2 0%,#f8f2e8 60%,#f6eee2 100%);border:0;isolation:isolate;padding-top:4.3rem;padding-bottom:4.1rem}
+.section::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.23;background:repeating-linear-gradient(42deg,transparent 0 2px,#d5bb9412 2px 3px,transparent 3px 7px);mask-image:linear-gradient(90deg,#000,transparent 40%,transparent 62%,#000)}
+.section::after{content:"";position:absolute;left:10%;right:10%;height:1px;bottom:0;background:linear-gradient(90deg,transparent,#bea16c70,transparent);pointer-events:none}
+.section h2{color:#917044;margin:.65rem auto 1rem;letter-spacing:-.018em;text-wrap:balance}
+.section .lead{color:#5d473e}
+.section .eyebrow{font-size:.82rem;letter-spacing:.16em;color:#955748}
+.ornament,.ornament.gold{height:39px;width:clamp(158px,40vw,210px);background:url('assets/floral-ornament.webp') center/contain no-repeat;gap:0;margin:1rem auto 1.6rem}
+.ornament span,.ornament b{visibility:hidden}
+.hero-copy .ornament{width:clamp(150px,38vw,194px);height:35px;filter:drop-shadow(0 1px 6px #fff3b84a)}
+.date-section{padding-top:2.5rem}
+.scratch-grid{gap:clamp(.6rem,2.8vw,1.2rem);margin-top:1.7rem}
+.scratch{background:linear-gradient(140deg,#fefaf3,#eee0c9);border-radius:42% 42% 8px 8px / 27% 27% 8px 8px;border-color:#c6aa77;box-shadow:0 10px 24px #8c6d3922,inset 0 0 0 4px #fff8ee;isolation:isolate}
+.scratch::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:linear-gradient(118deg,transparent 21%,#fff6c94d 42%,#fff9de8c 48%,transparent 64%);transform:translateX(-135%);animation:foilSweep 4.8s ease-in-out infinite}
+.scratch-item:nth-child(2) .scratch::after{animation-delay:.45s}
+.scratch-item:nth-child(3) .scratch::after{animation-delay:.9s}
+.scratch.seal-open::after{animation:none;opacity:0}
+.scratch canvas{transition:opacity .9s cubic-bezier(.18,.71,.33,1)}
+.scratch.seal-open{animation:sealGlow .8s ease-out both}
+@keyframes foilSweep{0%,42%{transform:translateX(-140%)}72%,100%{transform:translateX(140%)}}
+@keyframes sealGlow{0%{box-shadow:0 0 28px #dab56e99,inset 0 0 0 4px #fff8ee;transform:scale(.985)}100%{box-shadow:0 8px 19px #8c6d391c,inset 0 0 0 4px #fff8ee;transform:scale(1)}}
+.date-details{animation:royalTitle 1s both}
+.seal-particle{--x:0px;--y:0px;position:absolute;top:50%;left:50%;width:4px;height:4px;background:#e8ba65;z-index:4;border-radius:50%;pointer-events:none;animation:sealParticle .85s ease-out both}
+@keyframes sealParticle{from{opacity:1;transform:translate(0,0) scale(1)}to{opacity:0;transform:translate(var(--x),var(--y)) scale(.2)}}
+.family-section{padding:1.7rem 1.5rem 3.6rem}
+.arch-card{border-radius:47% 47% 6px 6px / 10% 10% 6px 6px;padding:3.6rem 1.45rem 2.5rem;box-shadow:0 0 0 5px #ecdfc7,0 0 0 6px #c8af7e,0 14px 38px #967b4721;background:radial-gradient(ellipse at center,#fffdf7 0%,#faf3e7 71%,#f0e3cc)}
+.arch-card::after{inset:10px;border-color:#cfb687}
+.arch-card .crest{margin-top:1.1rem;margin-bottom:1.25rem}
+.arch-floral{position:absolute;left:50%;top:1.35rem;width:180px;height:46px;transform:translateX(-50%);background:url('assets/floral-ornament.webp') center/contain no-repeat;pointer-events:none}
+.arch-dots{opacity:.18;mask-image:linear-gradient(#000,transparent 28%)}
+.arch-card .ornament{margin-top:1.55rem}
+.arch-card h3{color:#917044}
+.story-copy{color:#493a31;line-height:1.64}
+.story .story-sign{color:#967044}
+.celebrations .event-illustration{width:min(85%,270px);height:300px;border-radius:48% 48% 5px 5px / 27% 27% 5px 5px;box-shadow:0 0 0 4px #fff9ed,0 0 0 5px #c8ac79,0 12px 24px #9d7d4830;isolation:isolate}
+.event-illustration img{transition:transform 1.7s cubic-bezier(.23,.74,.35,1)}
+.event-illustration.cinema-on img{transform:scale(1.035)}
+.day-label{border-color:#cdb48a;background:linear-gradient(90deg,transparent,#f5e8d3aa,transparent);margin-bottom:1.3rem}
+.timeline:before{background:linear-gradient(#c6a66d,#d7c49e)}
+.event-name{color:#573d30}
+.event-time{color:#99663d}
+.event.featured .event-name,.event.featured .event-time{color:#9b4251}
+.countdown-section{color:#735844}
+.countdown-section h2{color:#917044}
+.counter strong{color:#9b7540}
+.counter span{color:#6c584a}
+.counter>div+div{border-color:#bd9e6c55}
+.countdown-section p{color:#795f4a}
+.diyas i{box-shadow:0 0 13px #ffb23540;background:linear-gradient(#c98449,#914221)}
+.diyas i:before{animation:flicker 1.5s alternate infinite;filter:drop-shadow(0 0 8px #ffb335)}
+.diyas i:nth-child(2n):before{animation-delay:.6s}
+.diyas i:nth-child(3n):before{animation-delay:.9s}
+.location .venue-art{position:relative;overflow:hidden;margin:1.8rem auto 1.9rem;width:min(100%,500px);border:1px solid #c8aa7b;border-radius:3px;background:#f3e7d3;box-shadow:0 0 0 4px #fff8eb,0 0 0 5px #d7c09c,0 9px 24px #70512c19}
+.venue-art img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform 2s cubic-bezier(.18,.71,.33,1)}
+.venue-art.cinema-on img{transform:scale(1.035)}
+.venue-art::after{content:"";position:absolute;pointer-events:none;inset:0;box-shadow:inset 0 0 18px #f9ecd15e}
+.primary{background:linear-gradient(100deg,#8b6939,#b18d50,#957241);border-color:#9e7a45;color:#fff8ec;box-shadow:0 5px 15px #7c592c22}
+.primary:hover{background:#8e6935}
+.map-panel{background:#f0e4ce;border-color:#c6aa77;box-shadow:0 8px 21px #8a6b3a14}
+.footer{padding-bottom:4.2rem}
+.footer .crest{color:#8e4451}
+.footer .footer-host{color:#8a653d}
+.footer::after{display:none}
+/* Entrance transitions - feature groups enter only as visitors scroll to them. */
+.cinema-ready .cinema-enter{opacity:0;translate:0 20px;transition:opacity .9s cubic-bezier(.22,.71,.31,1),translate .9s cubic-bezier(.22,.71,.31,1);transition-delay:var(--enter-delay,0ms)}
+.cinema-ready .cinema-enter.cinema-on,.cinema-ready .cinema-enter:focus-within{opacity:1;translate:0 0}
+.cinema-ready .cinema-enter.cinema-event{translate:-10px 8px}
+.cinema-ready .cinema-enter.cinema-event.cinema-on{translate:0 0}
+html[lang=gu] .section .eyebrow{letter-spacing:0}
+html[lang=gu] .hero-copy h1{font-size:clamp(2.6rem,6.5svh,4.55rem);line-height:1.05}
+html[lang=gu] .hero-copy h1 i{font-size:.47em;margin:.04em 0 .08em}
+html[lang=gu] .hero-intro,html[lang=gu] .hero-invite{font-size:1rem}
+html[lang=gu] .hero-venue{letter-spacing:0}
+@media(max-width:460px){
+ .hero{min-height:620px}
+ .hero-copy{top:clamp(3.9rem,8svh,4.8rem)}
+ .hero-copy h1{font-size:clamp(3.1rem,8.6svh,4.75rem);margin:.75rem auto .56rem}
+ .hero-copy .sacred{font-size:.83rem}
+ .hero-invite{font-size:1.08rem;margin:.6rem 0}
+ .hero-venue{font-size:.77rem}
+ .hero-copy .ornament{margin:.5rem auto .2rem;height:30px}
+ .section{padding-top:3.5rem;padding-bottom:3.5rem}
+ .date-section{padding-top:1.65rem}
+ .family-section{padding:1.4rem 1.25rem 3rem}
+ .arch-card{padding:3.25rem 1rem 2.25rem}
+ .arch-floral{width:155px;top:1.12rem}
+ .celebrations .event-illustration{height:250px}
+ .section .eyebrow{font-size:.72rem;letter-spacing:.12em}
+ .scratch-item .eyebrow{font-size:.68rem}
+ .control{width:39px;height:39px}
+}
+@media(max-height:700px) and (max-width:460px){
+ .hero-copy{top:3.6rem}
+ .hero-copy h1{font-size:3.45rem;line-height:.83}
+ .hero-copy .sacred{margin-bottom:.45rem}
+ .hero-invite{margin:.5rem 0}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero.is-playing .hero-photo,.hero.is-playing .hero-lights,.hero.is-playing .hero-copy>*,.hero.is-playing .hero-next{animation:none!important;filter:none}
+ .hero-photo{translate:0 0}.sky-show,.sparks,.seal-particle{display:none}
+ .cinema-ready .cinema-enter{opacity:1;translate:0 0;transition:none!important}
+}
+/* Keep the scrolling invitation link centred during its timed entrance. */
+.hero.is-playing .hero-next{animation:nextEntrance 1.4s 3.15s both}
+@keyframes nextEntrance{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}
+.hero-copy h1{font-size:clamp(3.45rem,7.5svh,4.7rem)}
+.hero-photo{background-position:center 20%}
+.hero-copy .ornament{height:28px}
+.hero-copy .hero-venue{font-size:.84rem}
+.section .eyebrow{font-size:.875rem}
+.scratch-item .eyebrow{font-size:.8rem}
+.location .venue-art{margin:1.4rem auto 1.7rem}
+@media(max-width:460px){
+ .hero-copy h1{font-size:clamp(3rem,7.1svh,4.1rem)}
+ .hero-copy{top:clamp(3.65rem,7.2svh,4.7rem)}
+ .hero-copy .ornament{height:27px}
+ .scratch-item .eyebrow{font-size:.76rem}
+}
+@media(max-height:700px) and (max-width:460px){.hero-copy h1{font-size:3.15rem}}
+@media(prefers-reduced-motion:reduce){.hero.is-playing .hero-next{animation:none!important}}
+
+/* Scroll-led ceremony highlight. The active diamond travels with the reading position. */
+.timeline .event {
+  isolation: isolate;
+}
+.timeline .event::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 4px;
+  bottom: 4px;
+  left: 32px;
+  right: -9px;
+  border-radius: 5px;
+  background: linear-gradient(100deg, #b9636b13, #d0ae7420 65%, #d7b7780a);
+  box-shadow: inset 2px 0 #b7835930;
+  opacity: 0;
+  transition: opacity .42s ease;
+  pointer-events: none;
+}
+.timeline .event .event-name,
+.timeline .event .event-time,
+.timeline .event .event-translation {
+  transition: color .38s ease, text-shadow .38s ease;
+}
+.timeline .event::after {
+  transition: background .38s ease, border-color .38s ease, box-shadow .38s ease, transform .38s ease;
+}
+.timeline .event.is-active::before { opacity: 1; }
+.timeline .event.is-active .event-name,
+.timeline .event.is-active .event-time {
+  color: #923b4e;
+  text-shadow: .45px 0 currentColor;
+}
+.timeline .event.is-active .event-translation { color: #94616a; }
+.timeline .event.is-active::after {
+  background: #973e50;
+  border-color: #973e50;
+  transform: translate(-50%,-50%) rotate(45deg) scale(1.18);
+  box-shadow: 0 0 0 4px #9f4a511b, 0 0 11px #b9894259;
+}
+@media(max-width:360px) {
+  .timeline .event::before { left: 23px; right: -5px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .timeline .event::before, .timeline .event::after,
+  .timeline .event .event-name, .timeline .event .event-time,
+  .timeline .event .event-translation { transition: none; }
+}
+
+/* Opening type is a single, centred composition, with its own stable vertical rhythm.
+   Keep the complete wedding message in the empty sky above the palace facade. */
+.hero .hero-copy {
+  position: absolute;
+  inset: calc(env(safe-area-inset-top, 0px) + clamp(4.15rem, 7.8svh, 5.7rem)) 0 auto;
+  width: 100%;
+  max-width: 610px;
+  margin-inline: auto;
+  padding: 0 clamp(1rem, 4.2vw, 1.75rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: clamp(.35rem, .9svh, .7rem);
+  text-align: center;
+}
+.hero .hero-copy > * { flex: 0 0 auto; max-width: 100%; }
+.hero .hero-copy .sacred {
+  margin: 0 0 .15rem;
+  font-size: clamp(.82rem, 3vw, .98rem);
+  line-height: 1.25;
+}
+.hero .hero-copy .hero-intro,
+.hero .hero-copy .hero-invite {
+  margin: 0;
+  font-size: clamp(1.05rem, 4.5vw, 1.42rem);
+  line-height: 1.28;
+  letter-spacing: .015em;
+  text-wrap: balance;
+  color: #fff6e4;
+  text-shadow: 0 2px 9px #061d30a6;
+}
+.hero .hero-copy .hero-names {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: .19em;
+  width: 100%;
+  white-space: nowrap;
+  font-size: clamp(2.55rem, 12.6vw, 4.7rem);
+  line-height: 1.12;
+  margin: .12rem 0 .18rem;
+  padding-block: 0 .08em;
+  letter-spacing: -.035em;
+  font-weight: 400;
+  font-style: italic;
+}
+.hero .hero-copy .hero-names > span {
+  display: block;
+  flex-shrink: 0;
+}
+.hero .hero-copy .hero-names > i {
+  display: block;
+  flex-shrink: 0;
+  margin: 0;
+  font-size: .48em;
+  line-height: 1.1;
+  letter-spacing: 0;
+  translate: 0 .055em;
+}
+.hero .hero-copy .ornament {
+  margin: .25rem auto .04rem;
+  width: clamp(130px, 40vw, 190px);
+  height: clamp(25px, 4svh, 33px);
+}
+.hero .hero-copy .hero-venue {
+  margin: 0;
+  color: #ffe9b9;
+  line-height: 1.3;
+  font-size: clamp(.85rem, 3.3vw, 1rem);
+  text-transform: none;
+  letter-spacing: .18em;
+  text-shadow: 0 1px 8px #071b32;
+}
+html[lang=gu] .hero .hero-copy .hero-names {
+  font-size: clamp(2.15rem, 10.5vw, 3.9rem);
+  line-height: 1.24;
+  font-style: normal;
+  letter-spacing: 0;
+}
+html[lang=gu] .hero .hero-copy .hero-names > i {
+  font-family: Cormorant, Georgia, serif;
+  font-style: italic;
+}
+html[lang=gu] .hero .hero-copy .hero-intro,
+html[lang=gu] .hero .hero-copy .hero-invite {
+  font-size: clamp(.93rem, 3.8vw, 1.15rem);
+  line-height: 1.45;
+}
+html[lang=gu] .hero .hero-copy .hero-venue {
+  letter-spacing: 0;
+}
+@media (max-width: 360px) {
+  .hero .hero-copy { padding-inline: .8rem; gap: .35rem; }
+  .hero .hero-copy .hero-names { font-size: clamp(2.15rem, 12.6vw, 2.85rem); }
+  html[lang=gu] .hero .hero-copy .hero-names { font-size: clamp(1.9rem, 10.4vw, 2.4rem); }
+}
+
+/* A single custom, transparent Rajwadi wedding emblem throughout the invitation. */
+.crest.crest-image {
+  display: block;
+  width: clamp(132px, 43vw, 192px);
+  height: auto;
+  aspect-ratio: 1;
+  border: 0;
+  outline: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: inherit;
+  overflow: visible;
+}
+.crest.crest-image .crest-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.arch-card .crest.crest-family {
+  margin: 1.05rem auto .8rem;
+  width: clamp(150px, 46vw, 210px);
+}
+.story-sign {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .4rem;
+}
+.story-sign .crest.crest-signature {
+  width: clamp(102px, 33vw, 146px);
+  margin: 0 auto .15rem;
+}
+.footer .crest.crest-footer {
+  width: clamp(138px, 40vw, 182px);
+  margin: 0 auto 1.1rem;
+}

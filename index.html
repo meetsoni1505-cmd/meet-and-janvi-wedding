@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#061b30">
+  <meta name="description" content="With love and blessings, you are invited to celebrate Meet and Janvi's wedding on 25 February 2027 in Bayad, Gujarat.">
+  <title>Meet & Janvi | Our Wedding</title>
+  <link rel="preload" href="assets/palace.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cinematic.css">
+  <script src="app.js" defer></script>
+  <script src="cinematic.js" defer></script>
+  <script src="timeline.js" defer></script>
+</head>
+<body>
+      <nav class="toolbar" aria-label="Invitation controls">
+        <button type="button" id="language" aria-label="Switch to Gujarati" class="control lang">ગુ</button>
+        <button type="button" id="replay" class="control replay" aria-label="Replay opening animation" title="Replay opening animation">↻</button>
+        <button type="button" id="sound" class="control sound" aria-label="Play music" aria-pressed="false">♫</button>
+      </nav>
+  <main id="invitation">
+    <section class="hero is-playing" id="welcome" aria-label="Wedding invitation">
+      <div class="hero-photo"></div>
+      <div class="hero-lights" aria-hidden="true"></div>
+      <div class="sky-show" aria-hidden="true"></div>
+      <div class="hero-aura"></div>
+      <div class="sparks" aria-hidden="true"></div>
+      <div class="hero-dissolve" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="sacred" lang="gu">॥ શ્રી ગણેશાય નમઃ ॥</p>
+        <div class="hero-intro" data-en="Together with our families" data-gu="અમારા પરિવાર સાથે">Together with our families</div>
+        <h1 class="hero-names"><span data-en="Meet" data-gu="મીત">Meet</span> <i>&amp;</i> <span data-en="Janvi" data-gu="જન્વી">Janvi</span></h1>
+        <p class="hero-invite" data-en="invite you to celebrate our wedding" data-gu="અમારા શુભલગ્નમાં આપનું હાર્દિક સ્વાગત છે">invite you to celebrate our wedding</p>
+        <div class="ornament gold" aria-hidden="true"><span></span><b>✧</b><span></span></div>
+        <p class="hero-venue" data-en="Bayad · Gujarat" data-gu="બાયડ · ગુજરાત">Bayad · Gujarat</p>
+      </div>
+      <a href="#date" class="hero-next"><span data-en="Discover our invitation" data-gu="નિમંત્રણ જુઓ">Discover our invitation</span><span aria-hidden="true">⌄</span></a>
+    </section>
+
+    <section class="section date-section" id="date">
+      <p class="eyebrow" data-en="A date to remember" data-gu="શુભ દિવસ">A date to remember</p>
+      <h2 data-en="Save the date" data-gu="લગ્નની તારીખ">Save the date</h2>
+      <div class="ornament"><span></span><b>✧</b><span></span></div>
+      <p class="lead" data-en="Scratch the golden seals to reveal our special day." data-gu="અમારા શુભ દિવસની તારીખ જાણવા સોનેરી પડ ખંજવાળો.">Scratch the golden seals to reveal our special day.</p>
+      <div class="scratch-grid" id="scratchCards">
+        <div class="scratch-item"><div class="scratch"><div class="reveal-value" data-en="25" data-gu="૨૫">25</div><canvas aria-hidden="true"></canvas></div><span class="eyebrow" data-en="Day" data-gu="દિવસ">Day</span></div>
+        <div class="scratch-item"><div class="scratch"><div class="reveal-value month" data-en="February" data-gu="ફેબ્રુઆરી">February</div><canvas aria-hidden="true"></canvas></div><span class="eyebrow" data-en="Month" data-gu="મહિનો">Month</span></div>
+        <div class="scratch-item"><div class="scratch"><div class="reveal-value" data-en="2027" data-gu="૨૦૨૭">2027</div><canvas aria-hidden="true"></canvas></div><span class="eyebrow" data-en="Year" data-gu="વર્ષ">Year</span></div>
+      </div>
+      <button class="text-button" id="revealDate" type="button" data-en="Reveal the date" data-gu="તારીખ જુઓ">Reveal the date</button>
+      <div id="dateDetails" class="date-details" hidden>
+        <p data-en="Thursday · Hast Melap at 5:30 PM" data-gu="ગુરુવાર · હસ્ત મેળાપ સાંજે ૫:૩૦ કલાકે">Thursday · Hast Melap at 5:30 PM</p>
+        <button type="button" class="outline calendar" data-calendar="wedding" data-en="Add wedding to calendar" data-gu="કૅલેન્ડરમાં ઉમેરો">Add wedding to calendar</button>
+      </div>
+    </section>
+
+    <section class="section family-section" id="family">
+      <div class="arch-card">
+        <div class="arch-dots" aria-hidden="true"></div>
+        <div class="arch-floral" aria-hidden="true"></div>
+        <div class="crest crest-image crest-family"><img src="assets/mj-wedding-crest.webp" alt="MJ — Meet and Janvi" class="crest-art" width="768" height="768" loading="lazy" decoding="async"></div>
+        <p class="sacred dark" lang="gu">॥ શ્રી ગણેશાય નમઃ ॥</p>
+        <p class="lead" data-en="With the blessings of our elders, we cordially invite you to the auspicious wedding of" data-gu="વડીલોના આશીર્વાદથી શુભલગ્નના પાવન પ્રસંગે આપને ભાવભર્યું નિમંત્રણ છે.">With the blessings of our elders, we cordially invite you to the auspicious wedding of</p>
+        <h3 data-en="Meet Soni" data-gu="ચિ. મીત">Meet Soni</h3>
+        <p class="eyebrow" data-en="Son of" data-gu="સુપુત્ર">Son of</p>
+        <p class="parents" data-en="Smt. Asmitaben & Shri Ketankumar Navnitlal Soni" data-gu="અ.સૌ. અસ્મિતાબેન તથા શ્રી કેતનકુમાર નવનીતલાલ સોની">Smt. Asmitaben &amp; Shri Ketankumar Navnitlal Soni</p>
+        <p class="town" data-en="Bayad" data-gu="બાયડ">Bayad</p>
+        <p class="with" data-en="with" data-gu="સાથે">with</p>
+        <h3 data-en="Janvi Soni" data-gu="ચિ. જન્વી">Janvi Soni</h3>
+        <p class="eyebrow" data-en="Daughter of" data-gu="સુપુત્રી">Daughter of</p>
+        <p class="parents" data-en="Smt. Mittalben & Shri Brijeshkumar Indravadanbhai Soni" data-gu="અ.સૌ. મિતલબેન તથા શ્રી બ્રિજેશકુમાર ઇન્દ્રવદનભાઈ સોની">Smt. Mittalben &amp; Shri Brijeshkumar Indravadanbhai Soni</p>
+        <p class="town" data-en="Talod" data-gu="તલોદ">Talod</p>
+        <div class="ornament"><span></span><b>✧</b><span></span></div>
+        <p class="eyebrow" data-en="Blessings from above" data-gu="અંતરીક્ષથી આશીર્વાદ">Blessings from above</p>
+        <p class="blessing" data-en="Late Shri Navnitlal Shankarlal Soni & Late Smt. Premilaben Navnitlal Soni" data-gu="સ્વ. નવનીતલાલ શંકરલાલ સોની તથા સ્વ. પ્રેમીલાબેન નવનીતલાલ સોની">Late Shri Navnitlal Shankarlal Soni &amp; Late Smt. Premilaben Navnitlal Soni</p>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <p class="eyebrow" data-en="Two hearts, one journey" data-gu="બે દિલ, એક સફર">Two hearts, one journey</p>
+      <h2 data-en="Our story" data-gu="અમારી પ્રેમકથા">Our story</h2>
+      <div class="ornament"><span></span><b>✧</b><span></span></div>
+      <div class="story-copy">
+        <p data-en="Once in a while, life brings two people together in the quietest way… a conversation that felt a little too warm, a silence that felt a little too safe." data-gu="ક્યારેક જીવન બે વ્યક્તિઓને એવી રીતે મળાવે છે કે એક વાતચીતથી જ અજાણ્યો સંબંધ પોતાનો લાગે છે… અને મૌન પણ વાતો કરવા લાગે છે.">Once in a while, life brings two people together in the quietest way… a conversation that felt a little too warm, a silence that felt a little too safe.</p>
+        <p data-en="We met, instantly connected, and even when life took us in different directions, destiny found a way to bring us back to each other." data-gu="અમે મળ્યાં અને પહેલી જ મુલાકાતે એકબીજા સાથે જોડાઈ ગયાં. જીવન અમને અલગ રસ્તે લઈ ગયું, પણ નસીબે ફરી અમને મળાવ્યાં.">We met, instantly connected, and even when life took us in different directions, destiny found a way to bring us back to each other.</p>
+        <p data-en="To hear the rest, you'll have to join us at our wedding." data-gu="બાકીની પ્રેમકથા સાંભળવા અમારા લગ્નમાં જરૂર આવજો.">To hear the rest, you'll have to join us at our wedding.</p>
+      </div>
+      <div class="story-sign"><span data-en="With love" data-gu="પ્રેમથી">With love</span><div class="crest crest-image crest-signature"><img src="assets/mj-wedding-crest.webp" alt="MJ — Meet and Janvi" class="crest-art" width="768" height="768" loading="lazy" decoding="async"></div></div>
+    </section>
+
+    <section class="section celebrations" id="celebrations">
+      <p class="eyebrow" data-en="The wedding festivities" data-gu="મંગલ પ્રસંગો">The wedding festivities</p>
+      <h2 data-en="Let the celebrations begin" data-gu="મંગલ પ્રસંગો">Let the celebrations begin</h2>
+      <div class="ornament"><span></span><b>✧</b><span></span></div>
+      <div class="event-illustration"><img src="assets/mandap.webp" alt="Original artwork of an illuminated Gujarati wedding mandap" loading="lazy"></div>
+      <div class="day-label"><span data-en="Wednesday" data-gu="બુધવાર">Wednesday</span><strong data-en="24 February 2027" data-gu="૨૪ ફેબ્રુઆરી ૨૦૨૭">24 February 2027</strong></div>
+      <div class="timeline" id="events24"></div>
+      <div class="day-label"><span data-en="Thursday" data-gu="ગુરુવાર">Thursday</span><strong data-en="25 February 2027" data-gu="૨૫ ફેબ્રુઆરી ૨૦૨૭">25 February 2027</strong></div>
+      <div class="timeline" id="events25"></div>
+      <p class="schedule-note" data-en="Dinner, Raas Garba and the wedding ceremony will be at Hotel Vrundavan, Bayad." data-gu="ભોજન સમારંભ, રાસ ગરબા અને લગ્ન સમારંભનું સ્થળ: વૃંદાવન હોટેલ, બાયડ.">Dinner, Raas Garba and the wedding ceremony will be at Hotel Vrundavan, Bayad.</p>
+      <button type="button" class="outline calendar" data-calendar="all" data-en="Add all events to calendar" data-gu="બધા પ્રસંગો કૅલેન્ડરમાં ઉમેરો">Add all events to calendar</button>
+    </section>
+
+    <section class="section countdown-section" id="countdown">
+      <h2 data-en="We're counting the moments" data-gu="શુભ ઘડીની રાહમાં">We're counting the moments</h2>
+      <div class="ornament gold"><span></span><b>✧</b><span></span></div>
+      <div class="counter" aria-label="Countdown to Ganesh Sthapan">
+        <div><strong id="days">00</strong><span data-en="Days" data-gu="દિવસ">Days</span></div>
+        <div><strong id="hours">00</strong><span data-en="Hours" data-gu="કલાક">Hours</span></div>
+        <div><strong id="minutes">00</strong><span data-en="Minutes" data-gu="મિનિટ">Minutes</span></div>
+        <div><strong id="seconds">00</strong><span data-en="Seconds" data-gu="સેકંડ">Seconds</span></div>
+      </div>
+      <p id="countdownCaption" data-en="Until our festivities begin · 24 February" data-gu="મંગલ પ્રસંગોની શરૂઆત · ૨૪ ફેબ્રુઆરી">Until our festivities begin · 24 February</p>
+      <div class="diyas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="section location" id="location">
+      <p class="eyebrow" data-en="Join us here" data-gu="આપનું સ્વાગત છે">Join us here</p>
+      <h2 data-en="The venue" data-gu="લગ્ન સ્થળ">The venue</h2>
+      <div class="ornament"><span></span><b>✧</b><span></span></div>
+      <figure class="venue-art" aria-label="Decorative royal palace illustration">
+        <img src="assets/royal-watercolor.webp" alt="" loading="lazy">
+      </figure>
+      <h3 data-en="Hotel Vrundavan" data-gu="વૃંદાવન હોટેલ">Hotel Vrundavan</h3>
+      <p data-en="Near Madhavkampa, Kapadvanj–Modasa Road, Bayad, Gujarat" data-gu="માધવકંપા, કપડવંજ–મોડાસા રોડ, બાયડ, ગુજરાત">Near Madhavkampa, Kapadvanj–Modasa Road, Bayad, Gujarat</p>
+      <div class="map-panel" id="mapPanel">
+        <div class="map-lines" aria-hidden="true"></div>
+        <div class="map-pin" aria-hidden="true"></div>
+        <div class="map-caption" data-en="Hotel Vrundavan · Bayad" data-gu="વૃંદાવન હોટેલ · બાયડ">Hotel Vrundavan · Bayad</div>
+        <button id="showMap" class="outline" data-en="Show live map" data-gu="નકશો જુઓ">Show live map</button>
+      </div>
+      <a class="primary" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel%20Vrundavan%20Bayad&amp;query_place_id=ChIJzweHHq8JXjkRuo4ZZemncBs" target="_blank" rel="noopener noreferrer" data-en="Open in Google Maps" data-gu="Google Maps માં ખોલો">Open in Google Maps</a>
+    </section>
+
+    <footer class="section footer" id="closing">
+      <div class="crest crest-image crest-footer"><img src="assets/mj-wedding-crest.webp" alt="MJ — Meet and Janvi" class="crest-art" width="768" height="768" loading="lazy" decoding="async"></div>
+      <h2 data-en="We can't wait to see you" data-gu="આપની આતુરતાથી રાહ જોઈશું">We can't wait to see you</h2>
+      <p data-en="Your presence will make our celebration even more special." data-gu="આપની ઉપસ્થિતિ અમારો આનંદ વધારશે.">Your presence will make our celebration even more special.</p>
+      <p class="footer-host" data-en="With love and warm wishes" data-gu="પ્રેમ અને શુભેચ્છાઓ સાથે">With love and warm wishes</p>
+      <a href="#welcome" class="text-button" data-en="Back to the beginning" data-gu="શરૂઆતમાં જાઓ">Back to the beginning</a>
+    </footer>
+  </main>
+</body>
+</html>
