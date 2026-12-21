@@ -2,19 +2,12 @@
 const byId=id=>document.getElementById(id);
 const venue='Hotel Vrundavan, near Madhavkampa, Bayad, Gujarat, India';
 const events=[
- {day:24,time:'07:15',label:'7:15 AM',guTime:'સવારે ૭:૧૫',en:'Ganesh Sthapan',gu:'ગણેશ સ્થાપન'},
- {day:24,time:'08:30',label:'8:30 AM',guTime:'સવારે ૮:૩૦',en:'Mandap Muhurat',gu:'મંડપ મુહૂર્ત'},
- {day:24,time:'09:15',label:'9:15 AM',guTime:'સવારે ૯:૧૫',en:'Pithi',gu:'પીઠી'},
- {day:24,time:'15:30',label:'3:30 PM',guTime:'બપોરે ૩:૩૦',en:'Mameru',gu:'મામેરું'},
- {day:24,time:'19:00',label:'7:00 PM',guTime:'સાંજે ૭:૦૦',en:'Dinner',gu:'ભોજન સમારંભ',venue:true},
- {day:24,time:'22:00',label:'10:00 PM',guTime:'રાત્રે ૧૦:૦૦',en:'Raas Garba',gu:'રાસ ગરબા',venue:true,featured:true},
- {day:25,time:'08:30',label:'8:30 AM',guTime:'સવારે ૮:૩૦',en:'Grah Shanti',gu:'ગ્રહશાંતિ'},
  {day:25,time:'16:00',label:'4:00 PM',guTime:'સાંજે ૪:૦૦',en:'Jaan Prasthan',gu:'જાન પ્રસ્થાન'},
  {day:25,time:'17:30',label:'5:30 PM',guTime:'સાંજે ૫:૩૦',en:'Hast Melap',gu:'હસ્ત મેળાપ',venue:true,featured:true}
 ];
 let lang='en';
 function renderEvents(){
- for (const day of [24,25]){
+ for (const day of [25]){
    const container=byId('events'+day);container.replaceChildren();
    for(const e of events.filter(item=>item.day===day)){
      const row=document.createElement('div');row.className='event';
@@ -87,13 +80,12 @@ const observer=new ResizeObserver(entries=>{for(const entry of entries){const it
 canvases.forEach(c=>observer.observe(c));
 
 // The countdown uses explicit IST, regardless of visitors' time zones.
-const startTime=Date.parse('2027-02-24T07:15:00+05:30');
-const finishTime=Date.parse('2027-02-25T17:30:00+05:30');
+const weddingTime=Date.parse('2027-02-25T17:30:00+05:30');
 function updateCountdown(){
- const now=Date.now(),target=now<startTime?startTime:finishTime,delta=Math.max(0,Math.floor((target-now)/1000));
+ const now=Date.now(),delta=Math.max(0,Math.floor((weddingTime-now)/1000));
  const pad=n=>String(n).padStart(2,'0');
  byId('days').textContent=pad(Math.floor(delta/86400));byId('hours').textContent=pad(Math.floor(delta%86400/3600));byId('minutes').textContent=pad(Math.floor(delta%3600/60));byId('seconds').textContent=pad(delta%60);
- if(now>=startTime){const p=byId('countdownCaption');p.dataset.en=now>=finishTime?'Our special day has arrived!':'Until our Hast Melap · 25 February';p.dataset.gu=now>=finishTime?'અમારો શુભ દિવસ આવી ગયો!':'હસ્ત મેળાપ સુધી · ૨૫ ફેબ્રુઆરી';p.textContent=p.dataset[lang]}
+ if(now>=weddingTime){const p=byId('countdownCaption');p.dataset.en='Our special day has arrived!';p.dataset.gu='અમારો શુભ દિવસ આવી ગયો!';p.textContent=p.dataset[lang]}
 }
 updateCountdown();setInterval(updateCountdown,1000);
 
